@@ -4,3 +4,4 @@ __pycache__/
 *.png
 .snakemake/.snakemake/
 __pycache__/
+.snakemake/

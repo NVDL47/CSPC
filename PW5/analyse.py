@@ -35,4 +35,4 @@ if __name__ == "__main__":
     rows = [analyse(f"data/seismogram_{k}.csv") for k in "AB"]
     ev = pd.DataFrame(rows)
     ev.to_csv("results/events.csv", index=False)
-    print(ev.round(2))
+    print(ev.round(2)) 

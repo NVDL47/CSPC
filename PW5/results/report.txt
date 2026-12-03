@@ -1,0 +1,3 @@
+seismogram_A.csv: P at 108.4 s, S at 144.1 s, distance 306 km, PGV 1.51 cm/s, magnitude 6.66.
+seismogram_B.csv: P at 84.2 s, S at 102.4 s, distance 156 km, PGV 0.57 cm/s, magnitude 5.36.
+Closer: seismogram_B.csv. ,Stronger: seismogram_A.csv.
